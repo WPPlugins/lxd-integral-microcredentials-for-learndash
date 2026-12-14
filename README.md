@@ -5,16 +5,20 @@ microcredentials) to LearnDash learners
 through [Open Badge Factory](https://openbadgefactory.com) or [CanCred](https://cancred.ca)
 (Open Badge Factory API v2) — no Zapier or other external automation required.
 
-**Status: 1.0.0, submitted to the WordPress.org plugin directory.** Developed and published
-independently by LXD Integral Learning Ltd.; not affiliated with or endorsed by Open Badge
-Factory, CanCred, LearnDash, or StellarWP.
+[![WordPress plugin version](https://img.shields.io/wordpress/plugin/v/lxd-integral-microcredentials-for-learndash?label=WordPress.org)](https://wordpress.org/plugins/lxd-integral-microcredentials-for-learndash/)
+[![Tested up to](https://img.shields.io/wordpress/plugin/tested/lxd-integral-microcredentials-for-learndash)](https://wordpress.org/plugins/lxd-integral-microcredentials-for-learndash/)
+[![Downloads](https://img.shields.io/wordpress/plugin/dt/lxd-integral-microcredentials-for-learndash)](https://wordpress.org/plugins/lxd-integral-microcredentials-for-learndash/advanced/)
+
+**Available in the [WordPress.org plugin directory](https://wordpress.org/plugins/lxd-integral-microcredentials-for-learndash/).**
+Developed and published independently by LXD Integral Learning Ltd.; not affiliated with or
+endorsed by Open Badge Factory, CanCred, LearnDash, or StellarWP.
 
 ## What it does
 
 - Connects to Open Badge Factory and/or CanCred and shows a live, verified connection status.
 - Syncs the badges available in each connected account.
-- Lets you define **triggers** — "when a learner completes *this* course, lesson, topic, or quiz,
-  award *that* badge" — with an optional minimum score on quiz triggers.
+- Lets you define **triggers** — "when a learner completes *this* course, lesson or topic, or
+  passes *this* quiz, award *that* badge" — with an optional minimum score on quiz triggers.
 - Issues the badge automatically in the background when a learner completes the item, retrying if
   the provider is temporarily unreachable and never issuing the same badge twice.
 - Lets you award badges by hand, and **backfill** a trigger over learners who finished before the
@@ -45,8 +49,8 @@ Factory, CanCred, LearnDash, or StellarWP.
 
 ## Installing
 
-Install it from the WordPress plugin directory (**Plugins → Add New**, search for "Open Badges for
-LearnDash"), or download the zip attached to the latest entry on the
+Install it from the [WordPress plugin directory](https://wordpress.org/plugins/lxd-integral-microcredentials-for-learndash/)
+(**Plugins → Add New**, search for "LXD Integral Microcredentials"), or download the zip attached to the latest entry on the
 [Releases page](https://github.com/LXD-Integral/lxd-integral-microcredentials-for-learndash/releases) and install it
 through **Plugins → Add New → Upload Plugin**. The archive contains only runtime files — no
 development dependencies, tests, or build tooling. (Development builds are also available as the
@@ -103,6 +107,17 @@ admin screen and failing on any PHP notice, warning or deprecation from the plug
 User documentation — an FAQ and material expanding on this README — lives in
 [docs/](docs/) and ships inside the release archive. The WordPress.org listing text is
 `readme.txt`.
+
+## Support and security
+
+- **Maintained until at least November 2029** (three years from 1.0.0), reviewed each November:
+  a weekly support window, compatibility kept current with each WordPress major release and the
+  OBF/CanCred API, and an independent security review each quarter on top of CI.
+- **Questions and problems:** the [WordPress.org support forum](https://wordpress.org/support/plugin/lxd-integral-microcredentials-for-learndash/);
+  reproducible bugs as [GitHub Issues](https://github.com/LXD-Integral/lxd-integral-microcredentials-for-learndash/issues).
+- **Security reports:** privately, via the repository's
+  [Report a vulnerability](https://github.com/LXD-Integral/lxd-integral-microcredentials-for-learndash/security/advisories/new)
+  form or security@lxdintegral.com. [SECURITY.md](SECURITY.md) is the full policy.
 
 ## License
 
